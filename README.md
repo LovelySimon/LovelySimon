@@ -7,7 +7,7 @@ Here are some ideas to get you started:
 -->
 - 🔭 正在攻读研究生
 - 🌱 学习Computer Vision ，深度学习，Java后端开发，想要走Java+大模型的应用开发路线
-- 💬 可以与我交流CV以及大模型相关问题
+- 💬 可以与我交流CV以及Java后端相关问题
 - 📫 How to reach me: anlinjie87@gmail.com
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=LovelySimon&show_icons=true&theme=transparent" /> 
