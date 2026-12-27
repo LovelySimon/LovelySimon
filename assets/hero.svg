@@ -75,24 +75,22 @@
       100% { transform: rotate(360deg); }
     }
     @keyframes roleA {
-      0%, 3% { opacity: 0; }
-      5%, 22% { opacity: 1; }
-      24%, 100% { opacity: 0; }
+      0%, 23% { opacity: 1; }
+      27%, 100% { opacity: 0; }
     }
     @keyframes roleB {
-      0%, 25% { opacity: 0; }
-      27%, 47% { opacity: 1; }
-      49%, 100% { opacity: 0; }
+      0%, 23% { opacity: 0; }
+      27%, 48% { opacity: 1; }
+      51%, 100% { opacity: 0; }
     }
     @keyframes roleC {
-      0%, 50% { opacity: 0; }
-      52%, 72% { opacity: 1; }
-      74%, 100% { opacity: 0; }
+      0%, 49% { opacity: 0; }
+      52%, 73% { opacity: 1; }
+      76%, 100% { opacity: 0; }
     }
     @keyframes roleD {
-      0%, 75% { opacity: 0; }
-      77%, 97% { opacity: 1; }
-      100% { opacity: 0; }
+      0%, 74% { opacity: 0; }
+      77%, 100% { opacity: 1; }
     }
     @media (prefers-reduced-motion: reduce) {
       .orbitGroup, .orbitSpin, .roleA, .roleB, .roleC, .roleD { animation: none; }
