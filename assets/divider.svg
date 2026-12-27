@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="44" viewBox="0 0 1200 44" fill="none" role="img" aria-label="Decorative divider">
+  <defs>
+    <linearGradient id="left" x1="36" y1="22" x2="552" y2="22" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#60A5FA" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="right" x1="648" y1="22" x2="1164" y2="22" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#2DD4BF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gem" x1="594" y1="0" x2="606" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="glow" x="-200%" y="-200%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path d="M36 22H548" stroke="url(#left)" stroke-width="1.5"/>
+  <path d="M652 22H1164" stroke="url(#right)" stroke-width="1.5"/>
+  <circle cx="578" cy="22" r="2.5" fill="#60A5FA" filter="url(#glow)"/>
+  <circle cx="622" cy="22" r="2.5" fill="#2DD4BF" filter="url(#glow)"/>
+  <g filter="url(#glow)">
+    <rect x="595.5" y="15.5" width="9" height="9" rx="1.5" transform="rotate(45 600 20)" fill="url(#gem)"/>
+  </g>
+  <circle cx="600" cy="20" r="2" fill="#F8FAFC"/>
+</svg>
